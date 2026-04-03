@@ -54,15 +54,15 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-sm opacity-80">
                 <MapPin className="w-4 h-4 mt-0.5 shrink-0" />
-                <span>12 Engineering Close, Victoria Island, Lagos, Nigeria</span>
+                <span>13, Jimoh Street, Alagbado, Lagos, Nigeria</span>
               </li>
               <li className="flex items-center gap-3 text-sm opacity-80">
                 <Phone className="w-4 h-4 shrink-0" />
-                <span>+234 801 234 5678</span>
+                <span>+234 808 322 0355</span>
               </li>
               <li className="flex items-center gap-3 text-sm opacity-80">
                 <Mail className="w-4 h-4 shrink-0" />
-                <span>info@olusamcivil.com</span>
+                <span>info@olusamccc.qzz.io</span>
               </li>
             </ul>
           </div>
@@ -71,7 +71,7 @@ const Footer = () => {
         <div className="mt-16 pt-8 border-t border-primary-foreground/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs opacity-60">© 2025 Olusam Civil Construction Company Ltd. All rights reserved.</p>
           <div className="flex items-center gap-6">
-            <span className="text-xs opacity-60">RC: 123456</span>
+            <span className="text-xs opacity-60">RC: 8563567</span>
             <span className="text-xs opacity-60">ISO 9001:2015 Certified</span>
           </div>
         </div>

@@ -10,6 +10,7 @@ const navLinks = [
   { label: "Projects", path: "/projects" },
   { label: "Blog", path: "/blog" },
   { label: "Contact", path: "/contact" },
+  { label: "Book", path: "/booking" },
 ];
 
 const Navbar = () => {
@@ -46,9 +47,9 @@ const Navbar = () => {
         </div>
 
         <div className="hidden lg:flex items-center gap-3">
-          <a href="tel:+2348012345678" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors">
+          <a href="tel:+2348083220355" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors">
             <Phone className="w-4 h-4" />
-            +234 801 234 5678
+            +234 808 322 0355
           </a>
           <Link
             to="/contact"

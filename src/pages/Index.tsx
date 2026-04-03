@@ -49,14 +49,20 @@ const Index = () => {
             </p>
             <div className="flex flex-wrap gap-4">
               <Link
-                to="/contact"
+                to="/booking"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-accent text-accent-foreground font-semibold hover:bg-orange-dark transition-colors"
               >
-                Get a Quote <ArrowRight className="w-4 h-4" />
+                Book a Consultation <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                to="/contact"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border-2 border-primary-foreground/30 text-primary-foreground font-semibold hover:bg-primary-foreground/10 transition-colors"
+              >
+                Get a Quote
               </Link>
               <Link
                 to="/projects"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border-2 border-primary-foreground/30 text-primary-foreground font-semibold hover:bg-primary-foreground/10 transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border-2 border-primary-foreground/20 text-primary-foreground/80 font-semibold hover:bg-primary-foreground/10 transition-colors"
               >
                 View Projects
               </Link>

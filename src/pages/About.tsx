@@ -50,7 +50,7 @@ const About = () => {
           <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
             <h2 className="text-3xl font-heading font-extrabold text-foreground mb-6">Our Story</h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
-              <p>Founded by Chief Engr. Olusam Adeyemi, our company began with a clear vision: to elevate construction standards in Nigeria to match global best practices.</p>
+              <p>Founded by Engr. Olumide Moyeolu Samson, our company began with a clear vision: to elevate construction standards in Nigeria to match global best practices.</p>
               <p>Starting with small-scale civil works in Lagos State, we have grown into a nationally recognized construction firm handling projects spanning roads, bridges, commercial complexes, and critical infrastructure across all six geopolitical zones.</p>
               <p>Today, with over 120 engineers and 250+ completed projects, we continue to push the boundaries of what's possible in Nigerian construction — embracing modern technology, cloud-based project management, and sustainable building practices.</p>
             </div>
